@@ -1,0 +1,82 @@
+[
+    {
+        "source": "Fact_Sales+",
+        "worksheet_name": "Highest category",
+        "chart_type": "Pie",
+        "rows": null,
+        "cols": [
+            "AVG(0)"
+        ],
+        "aggregation_rows": null,
+        "aggregation_cols": [
+            "usr(AVG(0))"
+        ],
+        "filters": [
+            "Account Name,CType,P.value1,0s,1s,Customer Type,State",
+            "Account Name,CType,P.value1,Dummy 0,Customer Type,Dummy 1,State"
+        ],
+        "encodings": [
+            "P.value1",
+            "Product Category",
+            "Net Sale Amount"
+        ],
+        "aggregation_encodings": [
+            "sum(Net Sale Amount)"
+        ],
+        "legends": [
+            "Product Category"
+        ]
+    },
+    {
+        "source": "Fact_Sales+",
+        "worksheet_name": "New",
+        "chart_type": "Pie",
+        "rows": null,
+        "cols": [
+            "AVG(0)"
+        ],
+        "aggregation_rows": null,
+        "aggregation_cols": [
+            "usr(AVG(0))"
+        ],
+        "filters": [],
+        "encodings": [
+            "Multiple Values",
+            "%New Customer",
+            "C.Net Sales Amount",
+            "Measure Names"
+        ],
+        "aggregation_encodings": [
+            "sum(C.Net Sales Amount)"
+        ],
+        "legends": [
+            "Measure Names"
+        ]
+    },
+    {
+        "source": "Fact_Sales+",
+        "worksheet_name": "Repeat",
+        "chart_type": "Pie",
+        "rows": null,
+        "cols": [
+            "AVG(0)"
+        ],
+        "aggregation_rows": null,
+        "aggregation_cols": [
+            "usr(AVG(0))"
+        ],
+        "filters": [],
+        "encodings": [
+            "Multiple Values",
+            "%Repeat Customer",
+            "C.Net Sales Amount",
+            "Measure Names"
+        ],
+        "aggregation_encodings": [
+            "sum(C.Net Sales Amount)"
+        ],
+        "legends": [
+            "Measure Names"
+        ]
+    }
+]

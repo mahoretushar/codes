@@ -1,0 +1,11 @@
+01_twbx_parser.py
+I/P - .twbx file
+O/P - tableau_extracted_data.json, .twb
+
+02_formatting.py
+I/P - tableau_extracted_data.json, .twb
+O/P - cleaned_visuals_output.json
+
+03_cleaning.py
+I/P - cleaned_visuals_output.json, .twb
+O/P - final_cleaned_visuals_output.json

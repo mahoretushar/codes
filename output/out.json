@@ -1,0 +1,82 @@
+[
+    {
+        "source": "Fact_Sales+",
+        "worksheet_name": "Highest category",
+        "chart_type": "Pie",
+        "rows": null,
+        "cols": [
+            "Calculation_263179103467753481"
+        ],
+        "aggregation_rows": null,
+        "aggregation_cols": [
+            "AGG(Calculation_263179103467753481)"
+        ],
+        "filters": [
+            "Account Name,CType,P.value1,0s,1s,Customer Type,State",
+            "Account Name,CType,P.value1,Dummy 0,Customer Type,Dummy 1,State"
+        ],
+        "encodings": [
+            "Product_Category",
+            "Net_Sale_Amount",
+            "Calculation_263179103468810250"
+        ],
+        "aggregation_encodings": [
+            "Sum(Net_Sale_Amount)"
+        ],
+        "legends": [
+            "Product_Category"
+        ]
+    },
+    {
+        "source": "Fact_Sales+",
+        "worksheet_name": "New",
+        "chart_type": "Pie",
+        "rows": null,
+        "cols": [
+            "Calculation_1326873103526420491"
+        ],
+        "aggregation_rows": null,
+        "aggregation_cols": [
+            "AGG(Calculation_1326873103526420491)"
+        ],
+        "filters": [],
+        "encodings": [
+            "%Repeat Customer (copy)_1326873103522668550",
+            "Calculation_1243837985060937751",
+            "Multiple Values",
+            "Measure Names"
+        ],
+        "aggregation_encodings": [
+            "Sum(Calculation_1243837985060937751)"
+        ],
+        "legends": [
+            "Measure Names"
+        ]
+    },
+    {
+        "source": "Fact_Sales+",
+        "worksheet_name": "Repeat",
+        "chart_type": "Pie",
+        "rows": null,
+        "cols": [
+            "Calculation_1326873103526420491"
+        ],
+        "aggregation_rows": null,
+        "aggregation_cols": [
+            "AGG(Calculation_1326873103526420491)"
+        ],
+        "filters": [],
+        "encodings": [
+            "Calculation_1243837985060937751",
+            "Multiple Values",
+            "Measure Names",
+            "Calculation_1326873103522385925"
+        ],
+        "aggregation_encodings": [
+            "Sum(Calculation_1243837985060937751)"
+        ],
+        "legends": [
+            "Measure Names"
+        ]
+    }
+]

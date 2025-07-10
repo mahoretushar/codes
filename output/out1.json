@@ -1,0 +1,82 @@
+[
+    {
+        "source": "Fact_Sales+",
+        "worksheet_name": "Highest category",
+        "chart_type": "Pie",
+        "rows": null,
+        "cols": [
+            "AVG(0)"
+        ],
+        "aggregation_rows": null,
+        "aggregation_cols": [
+            "AGG(AVG(0))"
+        ],
+        "filters": [
+            "Account Name,CType,P.value1,0s,1s,Customer Type,State",
+            "Account Name,CType,P.value1,Dummy 0,Customer Type,Dummy 1,State"
+        ],
+        "encodings": [
+            "Net_Sale_Amount",
+            "Calculation_263179103468810250",
+            "Product_Category"
+        ],
+        "aggregation_encodings": [
+            "Sum(Net Sale Amount)"
+        ],
+        "legends": [
+            "Product_Category"
+        ]
+    },
+    {
+        "source": "Fact_Sales+",
+        "worksheet_name": "New",
+        "chart_type": "Pie",
+        "rows": null,
+        "cols": [
+            "AVG(0)"
+        ],
+        "aggregation_rows": null,
+        "aggregation_cols": [
+            "AGG(AVG(0))"
+        ],
+        "filters": [],
+        "encodings": [
+            "Measure Names",
+            "Calculation_1243837985060937751",
+            "Multiple Values",
+            "%Repeat Customer (copy)_1326873103522668550"
+        ],
+        "aggregation_encodings": [
+            "Sum(C.Net Sales Amount)"
+        ],
+        "legends": [
+            "Measure Names"
+        ]
+    },
+    {
+        "source": "Fact_Sales+",
+        "worksheet_name": "Repeat",
+        "chart_type": "Pie",
+        "rows": null,
+        "cols": [
+            "AVG(0)"
+        ],
+        "aggregation_rows": null,
+        "aggregation_cols": [
+            "AGG(AVG(0))"
+        ],
+        "filters": [],
+        "encodings": [
+            "Measure Names",
+            "Calculation_1243837985060937751",
+            "Multiple Values",
+            "Calculation_1326873103522385925"
+        ],
+        "aggregation_encodings": [
+            "Sum(C.Net Sales Amount)"
+        ],
+        "legends": [
+            "Measure Names"
+        ]
+    }
+]

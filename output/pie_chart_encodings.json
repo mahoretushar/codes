@@ -1,0 +1,72 @@
+[
+    {
+        "source": "Fact_Sales+",
+        "worksheet_name": "Highest category",
+        "chart_type": "Pie",
+        "rows": null,
+        "cols": "([federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_263179103467753481:qk] + [federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_263179103467753481:qk])",
+        "filters": [
+            "[federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,0s,1s,Customer Type,State)]",
+            "[federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,Dummy 0,Customer Type,Dummy 1,State)]"
+        ],
+        "encodings": {
+            "wedge-size": [
+                "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:Net_Sale_Amount:qk]"
+            ],
+            "lod": [
+                "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_263179103468810250:nk]"
+            ],
+            "text": [
+                "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Product_Category:nk]",
+                "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:Net_Sale_Amount:qk]"
+            ],
+            "color": [
+                "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Product_Category:nk]"
+            ]
+        }
+    },
+    {
+        "source": "Fact_Sales+",
+        "worksheet_name": "New",
+        "chart_type": "Pie",
+        "rows": null,
+        "cols": "([federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1326873103526420491:qk] + [federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1326873103526420491:qk])",
+        "filters": [
+            "[federated.0sz47380z89mjr1epkikd0k516ws].[:Measure Names]"
+        ],
+        "encodings": {
+            "color": [
+                "[federated.0sz47380z89mjr1epkikd0k516ws].[:Measure Names]"
+            ],
+            "wedge-size": [
+                "[federated.0sz47380z89mjr1epkikd0k516ws].[Multiple Values]",
+                "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_1243837985060937751:qk]"
+            ],
+            "text": [
+                "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:%Repeat Customer (copy)_1326873103522668550:qk]"
+            ]
+        }
+    },
+    {
+        "source": "Fact_Sales+",
+        "worksheet_name": "Repeat",
+        "chart_type": "Pie",
+        "rows": null,
+        "cols": "([federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1326873103526420491:qk] + [federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1326873103526420491:qk])",
+        "filters": [
+            "[federated.0sz47380z89mjr1epkikd0k516ws].[:Measure Names]"
+        ],
+        "encodings": {
+            "color": [
+                "[federated.0sz47380z89mjr1epkikd0k516ws].[:Measure Names]"
+            ],
+            "wedge-size": [
+                "[federated.0sz47380z89mjr1epkikd0k516ws].[Multiple Values]",
+                "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_1243837985060937751:qk]"
+            ],
+            "text": [
+                "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1326873103522385925:qk]"
+            ]
+        }
+    }
+]

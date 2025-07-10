@@ -1,0 +1,1184 @@
+{
+    "calculations": {
+        "[Parameter 2]": {
+            "field_name": "Start Date",
+            "formula": "#2025-01-07#",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Parameter 3]": {
+            "field_name": "Date Options",
+            "formula": "true",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Parameter 5]": {
+            "field_name": "Search Accounts",
+            "formula": "\"\"",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Parameter 7]": {
+            "field_name": "Top Account Owners",
+            "formula": "10",
+            "data_source": "Parameters",
+            "table": null
+        },
+        "[Parameter 8]": {
+            "field_name": "User Guide",
+            "formula": "0",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Parameter 9]": {
+            "field_name": "Menu",
+            "formula": "2",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Start Date (copy)_1243837985040424970]": {
+            "field_name": "End Date",
+            "formula": "#2025-02-11#",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[%Repeat Customer (copy)_1326873103522668550]": {
+            "field_name": "%New Customer",
+            "formula": "SUM([Repeat Customer Revenue (copy)_1326873103522009092])/SUM({SUM([Net_Sale_Amount])})",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv"
+        },
+        "[Best Deal (copy) (copy)_456833954057019406]": {
+            "field_name": "Best Deal Customer",
+            "formula": "IF [Best Deal (copy)_456833954056126477] THEN [Account_Name] ELSE NULL END",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Customer.csv"
+        },
+        "[Best Deal (copy)_456833954056126477]": {
+            "field_name": "Is Best Deal?",
+            "formula": "[Calculation_1243837985060937751]=[Calculation_456833954055020556]",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Best Deal Customer (copy)_456833954059218959]": {
+            "field_name": "Top Account Owner",
+            "formula": "IF [Best Deal (copy)_456833954056126477] THEN [Sales_Rep_Name] ELSE NULL END",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Sales_Rep.csv"
+        },
+        "[C.Discount Amount (copy)_1243837985063403550]": {
+            "field_name": "P.Discount Amount",
+            "formula": "IF [P.Date Options (copy)_1243837985063129116] THEN [Discount_Amount] ELSE 0 END",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv"
+        },
+        "[C.Discount Amount (copy)_1326873103513776130]": {
+            "field_name": "C.Target Amount",
+            "formula": "IF [Calculation_1243837985043857422] THEN [Sales_Target] ELSE 0 END",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Goals.csv"
+        },
+        "[C.Gross Sales Amount (copy)_1243837985063403549]": {
+            "field_name": "P.Gross Sales Amount",
+            "formula": "INT([P.Date Options (copy)_1243837985063129116])*[Gross_Sale_Amount]",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv"
+        },
+        "[C.Net Sales Amount (copy)_1243837985061470232]": {
+            "field_name": "C.Gross Sales Amount",
+            "formula": "INT([Calculation_1243837985043857422])*[Gross_Sale_Amount]",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv"
+        },
+        "[C.Net Sales Amount (copy)_1243837985061908506]": {
+            "field_name": "C.Discount Amount",
+            "formula": "IF [Calculation_1243837985043857422] THEN [Discount_Amount] ELSE 0 END",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv"
+        },
+        "[C.Net Sales Amount (copy)_1243837985062412315]": {
+            "field_name": "C.Return Amount",
+            "formula": "IF [Calculation_1243837985043857422] THEN [Return_Amount] ELSE 0 END",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv"
+        },
+        "[C.Net Sales Amount (copy)_1243837985063403552]": {
+            "field_name": "P.Net Sales Amount",
+            "formula": "INT([P.Date Options (copy)_1243837985063129116])*[Net_Sale_Amount]",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv"
+        },
+        "[C.Net Sales Amount (copy)_1450159081012789249]": {
+            "field_name": "C.Leads",
+            "formula": "COUNTD(IF [Calculation_1243837985043857422] THEN [Lead_ID] END)",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Leads.csv"
+        },
+        "[C.Return Amount (copy)_1243837985063403551]": {
+            "field_name": "P.Return Amount",
+            "formula": "IF [P.Date Options (copy)_1243837985063129116] THEN [Return_Amount] ELSE 0 END",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv"
+        },
+        "[Calculation_1243837985016442880]": {
+            "field_name": "Conversion Rate",
+            "formula": "SUM(IF [Converted_Amount]>0 THEN 1 ELSE 0 END)/COUNT([Lead_ID])",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Leads.csv"
+        },
+        "[Calculation_1243837985026711553]": {
+            "field_name": "Quota Attainment Sales v Goals",
+            "formula": "SUM([Net_Sale_Amount])/SUM([Sales_Target])",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv"
+        },
+        "[Calculation_1243837985028067331]": {
+            "field_name": "Repeat Customer Revenue",
+            "formula": "IF [Is_Repeat_Customer]='Y' THEN [Net_Sale_Amount] ELSE 0 END",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Customer.csv"
+        },
+        "[Calculation_1243837985039192069]": {
+            "field_name": "P.Date",
+            "formula": "CASE [Parameters].[Parameter 1]\r\nWHEN 'week' THEN DATETRUNC('week',[Date_SK (Dim_Date.csv)])={MAX(DATETRUNC('week',[Date_SK (Dim_Date.csv)]))}\r\nWHEN 'month' THEN DATETRUNC('month',[Date_SK (Dim_Date.csv)])={MAX(DATETRUNC('month',[Date_SK (Dim_Date.csv)]))}\r\nWHEN 'year' THEN DATETRUNC('year',[Date_SK (Dim_Date.csv)])={MAX(DATETRUNC('year',[Date_SK (Dim_Date.csv)]))}\r\nEND",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Date.csv"
+        },
+        "[Calculation_1243837985043857422]": {
+            "field_name": "P.Date Options",
+            "formula": "CASE [Parameters].[Parameter 3]\r\nWHEN True THEN [Calculation_1243837985039192069]\r\nWHEN False THEN [P.Date (copy)_1243837985039478790]\r\nEND",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_1243837985060937751]": {
+            "field_name": "C.Net Sales Amount",
+            "formula": "INT([Calculation_1243837985043857422])*[Net_Sale_Amount]",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv"
+        },
+        "[Calculation_1243837985064169505]": {
+            "field_name": "Ch.Net Sales Amount",
+            "formula": "(SUM([Calculation_1243837985060937751])/SUM([C.Net Sales Amount (copy)_1243837985063403552]))-1",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_1247215624183128065]": {
+            "field_name": "P.Menu 1",
+            "formula": "[Parameters].[Parameter 9]=1",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_1247215624184729608]": {
+            "field_name": "Menu 1 True Color",
+            "formula": "IF [Calculation_1247215624183128065] THEN 'About' ELSE '' END",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_1326873103515906051]": {
+            "field_name": "Exceeded Goal by",
+            "formula": "ABS(SUM([C.Discount Amount (copy)_1326873103513776130])-SUM([Calculation_1243837985060937751]))",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_1326873103522385925]": {
+            "field_name": "%Repeat Customer",
+            "formula": "SUM([Calculation_1243837985028067331])/SUM({SUM([Net_Sale_Amount])})",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv"
+        },
+        "[Calculation_1326873103523037191]": {
+            "field_name": "%New R",
+            "formula": "1-[%Repeat Customer (copy)_1326873103522668550]",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_1326873103523151880]": {
+            "field_name": "%Repeat R",
+            "formula": "1-[Calculation_1326873103522385925]",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_1326873103870705676]": {
+            "field_name": "Converted Leads",
+            "formula": "IF [Converted_Amount]>0 THEN 1 ELSE 0 END",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Leads.csv"
+        },
+        "[Calculation_1326873103871672333]": {
+            "field_name": "Leads",
+            "formula": "COUNTD([Lead_ID])",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Leads.csv"
+        },
+        "[Calculation_1326873103912697873]": {
+            "field_name": "Closed Leads",
+            "formula": "COUNTD([Lead_ID (Fact_Sales.csv)])",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv"
+        },
+        "[Calculation_1450159080623947776]": {
+            "field_name": "#SalesRep",
+            "formula": "COUNTD([Sales_Rep_Name])",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Sales_Rep.csv"
+        },
+        "[Calculation_1490410069674946563]": {
+            "field_name": "Top account",
+            "formula": "IF [Calculation_656118238605549578] AND [Account Name Set] THEN [Account_Name] END",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Customer.csv"
+        },
+        "[Calculation_1490410069685723143]": {
+            "field_name": "cm.Gross",
+            "formula": "INT([Calculation_656118238605549578])*[Gross_Sale_Amount]",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv"
+        },
+        "[Calculation_1490410069696114705]": {
+            "field_name": "CP",
+            "formula": "[Calculation_656118238605549578] OR  [This month? (copy)_1490410069685886984]",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_1490410069699031058]": {
+            "field_name": "Calculation1",
+            "formula": "IF [Calculation_1490410069696114705] THEN [Gross_Sale_Amount] END",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv"
+        },
+        "[Calculation_1505046702080954368]": {
+            "field_name": "Highest Rep",
+            "formula": "SUM([C.Net Sales Amount (copy)_1243837985061470232])=WINDOW_MAX(SUM([C.Net Sales Amount (copy)_1243837985061470232]))",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_1505046702090465281]": {
+            "field_name": "Quick period display",
+            "formula": "[Parameters].[Parameter 3] = True",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_1505046702434861061]": {
+            "field_name": "P.UG1",
+            "formula": "[Parameters].[Parameter 8]=1",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_1505046702435332106]": {
+            "field_name": "P.UG Back",
+            "formula": "[Parameters].[Parameter 8]-1",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_1505046702435622924]": {
+            "field_name": "P.UG Start",
+            "formula": "INDEX()",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_1505046702435831821]": {
+            "field_name": "P.UG Exit",
+            "formula": "0",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_1604970371664334865]": {
+            "field_name": "Sales with Padding",
+            "formula": "WINDOW_MAX(SUM([Calculation_456833954377801756])) * 1.2",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_1604970371688230946]": {
+            "field_name": "- Sales with Padding / 5",
+            "formula": "-([Calculation_1604970371664334865]/5)",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_263179103448252416]": {
+            "field_name": "CType",
+            "formula": "IF [Is_Repeat_Customer]='Y' THEN 'Repeat' ELSE 'New' END",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Customer.csv"
+        },
+        "[Calculation_263179103454248964]": {
+            "field_name": "#Accounts",
+            "formula": "COUNTD([Account_Name])",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Customer.csv"
+        },
+        "[Calculation_263179103458996230]": {
+            "field_name": "P.Search",
+            "formula": "CONTAINS(LOWER([Account_Name]),[Parameters].[Parameter 5])",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Customer.csv"
+        },
+        "[Calculation_263179103468810250]": {
+            "field_name": "P.value1",
+            "formula": "'show details'",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_263179103468883979]": {
+            "field_name": "True value",
+            "formula": "[Calculation_263179103468810250]=[Parameters].[Parameter 6]",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_263179103469494284]": {
+            "field_name": "P.value2",
+            "formula": "'default'",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_263179103469670413]": {
+            "field_name": "True value 2",
+            "formula": "[Calculation_263179103469494284]=[Parameters].[Parameter 6]",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_396316771676069889]": {
+            "field_name": "Met Target Label",
+            "formula": "IF [Calculation_656118237890506752] THEN 'Target Met/Exceeded' ELSE 'Target Unmet' END",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_456833953657257984]": {
+            "field_name": "Today",
+            "formula": "TODAY()",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_456833953682825218]": {
+            "field_name": "Net Change",
+            "formula": "[Calculation_1243837985064169505]>0",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_456833953744482311]": {
+            "field_name": "P.SM Highest",
+            "formula": "SUM([Net_Sale_Amount])=WINDOW_MAX(SUM([Net_Sale_Amount]))",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv"
+        },
+        "[Calculation_456833953745477640]": {
+            "field_name": "Monthly Avg Sales",
+            "formula": "AVG({FIXED DATETRUNC('month',[Date_SK (Dim_Date.csv)]) : \r\nSUM(IF YEAR([Date_SK (Dim_Date.csv)]) = YEAR(TODAY()) THEN [Net_Sale_Amount] \r\nELSE 0 END)})",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Date.csv"
+        },
+        "[Calculation_456833954055020556]": {
+            "field_name": "Best Deal",
+            "formula": "{MAX([Calculation_1243837985060937751])}",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_456833954071953425]": {
+            "field_name": "Date Range Start",
+            "formula": "{MIN(IF [P.Date Options (copy)_1243837985063129116] THEN [Date_SK (Dim_Date.csv)] END)}",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Date.csv"
+        },
+        "[Calculation_456833954377801756]": {
+            "field_name": "Monthly Sales",
+            "formula": "{FIXED DATETRUNC('month',[Date_SK (Dim_Date.csv)]):\r\nSUM([Net_Sale_Amount])}",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Date.csv"
+        },
+        "[Calculation_656118237890506752]": {
+            "field_name": "Met Target?",
+            "formula": "SUM([Calculation_456833954377801756])>=SUM([Monthly Sales (copy)_656118237891297281])",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_656118238605549578]": {
+            "field_name": "This month?",
+            "formula": "DATETRUNC('month',[Date_SK])={MAX(DATETRUNC('month',[Date_SK]))}",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv"
+        },
+        "[Calculation_656118238606811147]": {
+            "field_name": "Rank Top 10%",
+            "formula": "RANK_PERCENTILE(SUM([Calculation_1243837985060937751]))",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Calculation_942941174799134720]": {
+            "field_name": "Dummy 0",
+            "formula": "0",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Ch.DiscountAmount (copy)_1243837985068183588]": {
+            "field_name": "Ch.Return Amount",
+            "formula": "(SUM([C.Net Sales Amount (copy)_1243837985062412315])/SUM([C.Return Amount (copy)_1243837985063403551]))-1",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Ch.Gross Sales Amount (copy)_1243837985068081187]": {
+            "field_name": "Ch.DiscountAmount",
+            "formula": "(SUM([C.Net Sales Amount (copy)_1243837985061908506])/SUM([C.Discount Amount (copy)_1243837985063403550]))-1",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Ch.Net Sales Amount (copy)_1243837985067937826]": {
+            "field_name": "Ch.Gross Sales Amount",
+            "formula": "(SUM([C.Net Sales Amount (copy)_1243837985061470232])/SUM([C.Gross Sales Amount (copy)_1243837985063403549]))-1",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Date Range Start (copy)_1490410069688737805]": {
+            "field_name": "Date Range Start A",
+            "formula": "{MIN(IF [Calculation_1243837985043857422] THEN [Date_SK (Dim_Date.csv)] END)}",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Date.csv"
+        },
+        "[Date Range Start (copy)_456833954072281106]": {
+            "field_name": "Date Range End",
+            "formula": "{MAX(IF [P.Date Options (copy)_1243837985063129116] THEN [Date_SK (Dim_Date.csv)] END)}",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Date.csv"
+        },
+        "[Date Range Start A (copy)_1490410069688877071]": {
+            "field_name": "Date Range End A",
+            "formula": "{MAX(IF [P.Date Options (copy)_1243837985063129116] THEN [Date_SK (Dim_Date.csv)] END)}",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Date.csv"
+        },
+        "[Date SK (Dim Date.csv) (copy)_396316771673509888]": {
+            "field_name": "Date SK (Dim Date.csv) (copy)",
+            "formula": "DATENAME('month',[Date_SK (Dim_Date.csv)])",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Date.csv"
+        },
+        "[Date filter display (copy)_1505046702093512706]": {
+            "field_name": "Custom Date Display",
+            "formula": "[Parameters].[Parameter 3] = False",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Dummy 0 (copy)_942941174799306753]": {
+            "field_name": "Dummy 1",
+            "formula": "1",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Menu Label 1 (copy)_1247215624185024521]": {
+            "field_name": "Menu 1 False Color",
+            "formula": "IF [Parameters].[Parameter 9]<>1 THEN 'About' ELSE '' END",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Monthly Avg Sales (copy)_456833954047901705]": {
+            "field_name": "Monthly Avg Leads",
+            "formula": "AVG({FIXED DATETRUNC('month',[Date_SK (Dim_Date.csv)]) : \r\nCOUNTD(IF YEAR([Date_SK (Dim_Date.csv)]) = YEAR(TODAY()) THEN [Lead_ID] \r\nEND)})",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Date.csv"
+        },
+        "[Monthly Sales (copy)_656118237891297281]": {
+            "field_name": "Monthly Sales T",
+            "formula": "{FIXED DATETRUNC('month',[Date_SK (Dim_Date.csv)]):\r\nSUM([Sales_Target])}",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Date.csv"
+        },
+        "[Net Change (copy 2)_263179103458263045]": {
+            "field_name": "Gross Change",
+            "formula": "[Ch.Net Sales Amount (copy)_1243837985067937826]>0",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Net Change (copy)_456833954079580180]": {
+            "field_name": "Net Change (copy)",
+            "formula": "{SUM([Calculation_1243837985060937751])}>{SUM([C.Net Sales Amount (copy)_1243837985063403552])}",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[P.Custom Range (copy)_1243837985057976342]": {
+            "field_name": "P.Custom Range PY",
+            "formula": "[Date_SK (Dim_Date.csv)]>=DATEADD('year',-1,[Parameters].[Parameter 2])\r\nAND [Date_SK (Dim_Date.csv)]<=DATEADD('year',-1,[Parameters].[Start Date (copy)_1243837985040424970])",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Date.csv"
+        },
+        "[P.Date (copy)_1243837985039478790]": {
+            "field_name": "P.Custom Range",
+            "formula": "[Date_SK (Dim_Date.csv)]>=[Parameters].[Parameter 2] AND [Date_SK (Dim_Date.csv)]<=[Parameters].[Start Date (copy)_1243837985040424970]",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Date.csv"
+        },
+        "[P.Date (copy)_1243837985046241296]": {
+            "field_name": "P.Date PY",
+            "formula": "CASE [Parameters].[Parameter 1]\r\nWHEN 'week' THEN DATETRUNC('week',[Date_SK (Dim_Date.csv)])=DATEADD('week',-1,{MAX(DATETRUNC([Parameters].[Parameter 1],[Date_SK (Dim_Date.csv)]))}) //Previous week\r\nWHEN 'month' THEN DATETRUNC('month',[Date_SK (Dim_Date.csv)])=DATEADD('year',-1,{MAX(DATETRUNC([Parameters].[Parameter 1],[Date_SK (Dim_Date.csv)]))}) //Same month previous year\r\nWHEN 'year' THEN MONTH([Date_SK (Dim_Date.csv)]) <= MONTH({MAX([Date_SK (Dim_Date.csv)])})\r\nAND DATETRUNC('year', [Date_SK (Dim_Date.csv)]) = DATEADD('year', -1, {MAX(DATETRUNC('year', [Date_SK (Dim_Date.csv)]))})\r\nEND",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Date.csv"
+        },
+        "[P.Date Options (copy)_1243837985063129116]": {
+            "field_name": "P.Date Options PY",
+            "formula": "CASE [Parameters].[Parameter 3]\r\nWHEN True THEN [P.Date (copy)_1243837985046241296]\r\nWHEN False THEN [P.Custom Range (copy)_1243837985057976342]\r\nEND",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[P.Menu 1 (copy) (copy)_1247215624183406595]": {
+            "field_name": "P.Menu 3",
+            "formula": "[Parameters].[Parameter 9]=3",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[P.Menu 1 (copy)_1247215624183394306]": {
+            "field_name": "P.Menu 2",
+            "formula": "[Parameters].[Parameter 9]=2",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[P.Menu 3 (copy)_1247215624183525380]": {
+            "field_name": "P.Menu 4",
+            "formula": "[Parameters].[Parameter 9]=4",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[P.SM Highest (copy)_263179103463841799]": {
+            "field_name": "Account Gross Highest",
+            "formula": "SUM([Gross_Sale_Amount])=WINDOW_MAX(SUM([Gross_Sale_Amount]))",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv"
+        },
+        "[P.UG Back (copy)_1505046702435422219]": {
+            "field_name": "P.UG Next",
+            "formula": "[Parameters].[Parameter 8]+1",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[P.UG1 (copy)_1505046702434955270]": {
+            "field_name": "P.UG2",
+            "formula": "[Parameters].[Parameter 8]=2",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[P.UG2 (copy)_1505046702435000327]": {
+            "field_name": "P.UG3",
+            "formula": "[Parameters].[Parameter 8]=3",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[P.UG3 (copy)_1505046702435041288]": {
+            "field_name": "P.UG4",
+            "formula": "[Parameters].[Parameter 8]=4",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[P.UG4 (copy)_1505046702435094537]": {
+            "field_name": "P.UG5",
+            "formula": "[Parameters].[Parameter 8]=5",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv_AC97FED844D442809929BEFBB8387E65"
+        },
+        "[Repeat Customer Revenue (copy)_1326873103522009092]": {
+            "field_name": "New Customer Revenue",
+            "formula": "IF [Is_Repeat_Customer]='N' THEN [Net_Sale_Amount] ELSE 0 END",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Dim_Customer.csv"
+        },
+        "[This month? (copy)_1490410069685886984]": {
+            "field_name": "Prior Month?",
+            "formula": "DATETRUNC('month',[Date_SK])=DATEADD('month',-12,{MAX(DATETRUNC('month',[Date_SK]))})",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv"
+        },
+        "[cm.Gross (copy)_1490410069686226953]": {
+            "field_name": "pp.Gross",
+            "formula": "INT([This month? (copy)_1490410069685886984])*[Gross_Sale_Amount]",
+            "data_source": "federated.0sz47380z89mjr1epkikd0k516ws",
+            "table": "Fact_Sales.csv"
+        }
+    },
+    "visuals": [
+        {
+            "Type": "Worksheet",
+            "Source": "#Accounts",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_263179103454248964:qk]",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_263179103448252416:nk], [federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_263179103458996230:nk], [federated.0sz47380z89mjr1epkikd0k516ws].[none:Customer_Type:nk], [federated.0sz47380z89mjr1epkikd0k516ws].[none:State:nk], [federated.0sz47380z89mjr1epkikd0k516ws].[sum:Net_Sale_Amount:qk]",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Account Details",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Account_Name:nk], [federated.0sz47380z89mjr1epkikd0k516ws].[none:Customer_Type:nk], [federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_263179103448252416:nk], [federated.0sz47380z89mjr1epkikd0k516ws].[sum:Gross_Sale_Amount:qk]",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,0s,1s,Customer Type,State)], [federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,Customer Type,State)], [federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,Dummy 0,Customer Type,Dummy 1,State)], [federated.0sz47380z89mjr1epkikd0k516ws].[none:Account_Name:nk]",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Account Spend",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:C.Net Sales Amount (copy)_1243837985061470232:qk], [federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1243837985064169505:qk], [federated.0sz47380z89mjr1epkikd0k516ws].[sum:C.Gross Sales Amount (copy)_1243837985063403549:qk], [federated.0sz47380z89mjr1epkikd0k516ws].[none:Date Range Start (copy)_456833954072281106:qk], [federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_456833954071953425:qk]",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,0s,1s,Customer Type,State)], [federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,Dummy 0,Customer Type,Dummy 1,State)]",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Account Spend .2",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:Net Change (copy 2)_263179103458263045:nk], [federated.0sz47380z89mjr1epkikd0k516ws].[usr:Ch.Net Sales Amount (copy)_1243837985067937826:qk]",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,0s,1s,Customer Type,State)], [federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,Customer Type,State)], [federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,Dummy 0,Customer Type,Dummy 1,State)]",
+            "Legend": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:Net Change (copy 2)_263179103458263045:nk]",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Account Spend Trends",
+            "Rows": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:Gross_Sale_Amount:qk]",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[tmn:Date_SK (Dim_Date.csv):ok]",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,0s,1s,Customer Type,State)], [federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,Dummy 0,Customer Type,Dummy 1,State)], [federated.0sz47380z89mjr1epkikd0k516ws].[none:Product_Category:nk]",
+            "Legend": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:P.SM Highest (copy)_263179103463841799:nk]",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Accounts Page",
+            "Rows": "([federated.0sz47380z89mjr1epkikd0k516ws].[none:Account_Name:nk] / ([federated.0sz47380z89mjr1epkikd0k516ws].[none:Customer_Type:nk] / ([federated.0sz47380z89mjr1epkikd0k516ws].[none:State:nk] / ([federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_263179103448252416:nk] / ([federated.0sz47380z89mjr1epkikd0k516ws].[sum:Gross_Sale_Amount:ok] / [federated.0sz47380z89mjr1epkikd0k516ws].[sum:Lifetime_Value:ok])))))",
+            "Columns": "",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[Action (1s)], [federated.0sz47380z89mjr1epkikd0k516ws].[Action (Dummy 1)], [federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_263179103448252416:nk], [federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_263179103458996230:nk], [federated.0sz47380z89mjr1epkikd0k516ws].[none:Customer_Type:nk], [federated.0sz47380z89mjr1epkikd0k516ws].[none:State:nk], [federated.0sz47380z89mjr1epkikd0k516ws].[sum:Gross_Sale_Amount:ok], [federated.0sz47380z89mjr1epkikd0k516ws].[sum:Gross_Sale_Amount:qk]",
+            "Legend": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_263179103485456409:nk]",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Back to default",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_263179103488634908:nk], [federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_263179103469494284:nk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Best Deal",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_456833954055020556:qk], [federated.0sz47380z89mjr1epkikd0k516ws].[none:Best Deal (copy) (copy)_456833954057019406:nk]",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Best Deal (copy)_456833954056126477:nk]",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Close Guide 0",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_1505046702435831821:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Close Guide 1",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_1505046702435831821:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Close Guide 2",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_1505046702435831821:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Close Guide 3",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_1505046702435831821:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Close Guide 4",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_1505046702435831821:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Close Guide 5",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_1505046702435831821:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Conversion Rate",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1243837985016442880:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Gross",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:C.Net Sales Amount (copy)_1243837985061470232:qk], [federated.0sz47380z89mjr1epkikd0k516ws].[usr:Ch.Net Sales Amount (copy)_1243837985067937826:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Gross by Product Category",
+            "Rows": "[federated.0sz47380z89mjr1epkikd0k516ws].[[federated.0sz47380z89mjr1epkikd0k516ws].[sum:C.Net Sales Amount (copy)_1243837985061470232:qk] + [federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_1243837985060937751:qk]]",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Product_Category:nk]",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[:Measure Names]",
+            "Legend": "[federated.0sz47380z89mjr1epkikd0k516ws].[:Measure Names]",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Header 1",
+            "Rows": "",
+            "Columns": "([federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1247215624184061958:qk] + [federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1247215624524779547:qk])",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[Action (Dummy 1)]",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Header 2",
+            "Rows": "",
+            "Columns": "([federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1247215624184061958:qk] + [federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1247215624524832796:qk])",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[Action (Dummy 1)]",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Header 3",
+            "Rows": "",
+            "Columns": "([federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1247215624184061958:qk] + [federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1247215624524865565:qk])",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[Action (Dummy 1)]",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Header 4",
+            "Rows": "",
+            "Columns": "([federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1247215624184061958:qk] + [federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1247215624524898334:qk])",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[Action (Dummy 1)]",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Hello",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_456833953657257984:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Highest category",
+            "Rows": "",
+            "Columns": "([federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_263179103467753481:qk] + [federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_263179103467753481:qk])",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,0s,1s,Customer Type,State)], [federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,Dummy 0,Customer Type,Dummy 1,State)]",
+            "Legend": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Product_Category:nk]",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Highest category 2",
+            "Rows": "([federated.0sz47380z89mjr1epkikd0k516ws].[none:Product_Category:nk] / ([federated.0sz47380z89mjr1epkikd0k516ws].[sum:Gross_Sale_Amount:ok] / [federated.0sz47380z89mjr1epkikd0k516ws].[pcto:sum:Gross_Sale_Amount:ok:2]))",
+            "Columns": "",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,0s,1s,Customer Type,State)], [federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,Dummy 0,Customer Type,Dummy 1,State)]",
+            "Legend": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Product_Category:nk]",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "KPI Trends",
+            "Rows": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:Net_Sale_Amount:qk]",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[tmn:Date_SK (Dim_Date.csv):ok]",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Product_Category:nk], [federated.0sz47380z89mjr1epkikd0k516ws].[yr:Date_SK (Dim_Date.csv):ok]",
+            "Legend": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_456833953744482311:nk]",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Last Updated",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_1505046702110294020:nk]",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,0s,1s,Customer Type,State)], [federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,Dummy 0,Customer Type,Dummy 1,State)]",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Last Updated (2)",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_1505046702110294020:nk]",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,0s,1s,Customer Type,State)]",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Lead Sources",
+            "Rows": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Lead_Source:nk]",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:C.Net Sales Amount (copy)_1450159081012789249:qk]",
+            "Filters": "",
+            "Legend": "[federated.0sz47380z89mjr1epkikd0k516ws].[io:Lead Source Set:nk]",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Lead Sources (2)",
+            "Rows": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:C.Net Sales Amount (copy)_1450159081012789249:qk]",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[tdy:Date_SK (Fact_Leads.csv):qk]",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_1243837985043857422:nk]",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Leads",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:C.Net Sales Amount (copy)_1450159081012789249:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Leads to Closed won",
+            "Rows": "([federated.0sz47380z89mjr1epkikd0k516ws].[[federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1326873103871672333:qk] + [federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_1326873103870705676:qk] + [federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1326873103912697873:qk]] + [federated.0sz47380z89mjr1epkikd0k516ws].[[federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1326873103871672333:qk] + [federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_1326873103870705676:qk] + [federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1326873103912697873:qk]])",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[:Measure Names]",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[:Measure Names]",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Monthly Averages",
+            "Rows": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_456833954049724427:nk]",
+            "Columns": "",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Net",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_1243837985060937751:qk], [federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1243837985064169505:qk], [federated.0sz47380z89mjr1epkikd0k516ws].[sum:C.Net Sales Amount (copy)_1243837985063403552:qk], [federated.0sz47380z89mjr1epkikd0k516ws].[none:Date Range Start (copy)_456833954072281106:qk], [federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_456833954071953425:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Net (2)",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_456833953682825218:nk], [federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1243837985064169505:qk]",
+            "Filters": "",
+            "Legend": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_456833953682825218:nk]",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Net Trend",
+            "Rows": "([federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_1243837985060937751:qk] + [federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_1243837985060937751:qk])",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[tdy:Date_SK:qk]",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_1243837985043857422:nk]",
+            "Legend": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Net Change (copy)_456833954079580180:nk]",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "New",
+            "Rows": "",
+            "Columns": "([federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1326873103526420491:qk] + [federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1326873103526420491:qk])",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[:Measure Names]",
+            "Legend": "[federated.0sz47380z89mjr1epkikd0k516ws].[:Measure Names]",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Next 1",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:P.UG Back (copy)_1505046702435422219:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Next 2",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:P.UG Back (copy)_1505046702435422219:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Next 3",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:P.UG Back (copy)_1505046702435422219:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Next 4",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:P.UG Back (copy)_1505046702435422219:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Notification Tooltip",
+            "Rows": "([federated.0sz47380z89mjr1epkikd0k516ws].[sum:Gross_Sale_Amount:qk] + [federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_1490410069699031058:qk])",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[tmn:Date_SK:qk]",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[Tooltip (Top account,Date Range Start A,Date Range End A)]",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Previous 1",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_1505046702435332106:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Previous 2",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_1505046702435332106:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Previous 3",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_1505046702435332106:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Previous 4",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_1505046702435332106:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "QA2",
+            "Rows": "",
+            "Columns": "([federated.0sz47380z89mjr1epkikd0k516ws].[sum:Sales_Target:qk] + [federated.0sz47380z89mjr1epkikd0k516ws].[sum:Net_Sale_Amount:qk])",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[yr:Date_SK (Dim_Date.csv):ok]",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "QA2.1",
+            "Rows": "([federated.0sz47380z89mjr1epkikd0k516ws].[sum:Calculation_456833954377801756:qk] + [federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1604970371688230946:qk])",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[mn:Date_SK (Dim_Date.csv):ok]",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[yr:Date_SK (Dim_Date.csv):ok]",
+            "Legend": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_656118237890506752:nk]",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Repeat",
+            "Rows": "",
+            "Columns": "([federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1326873103526420491:qk] + [federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1326873103526420491:qk])",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[:Measure Names]",
+            "Legend": "[federated.0sz47380z89mjr1epkikd0k516ws].[:Measure Names]",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Reps",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1450159080623947776:qk]",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[Action (Account Name,CType,P.value1,0s,1s,Customer Type,State)]",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Sales Rep",
+            "Rows": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:C.Net Sales Amount (copy)_1243837985061470232:qk]",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Sales_Rep_Name:nk]",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Sales_Rep_Name:nk]",
+            "Legend": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1505046702080954368:nk]",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Sales Rep (2)",
+            "Rows": "[federated.0sz47380z89mjr1epkikd0k516ws].[sum:C.Net Sales Amount (copy)_1243837985061470232:qk]",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Team:nk]",
+            "Filters": "",
+            "Legend": "[federated.0sz47380z89mjr1epkikd0k516ws].[io:Team Set:nk]",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Sheet 24",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_1490410069674946563:nk], [federated.0sz47380z89mjr1epkikd0k516ws].[sum:C.Net Sales Amount (copy)_1243837985061470232:qk], [federated.0sz47380z89mjr1epkikd0k516ws].[sum:C.Gross Sales Amount (copy)_1243837985063403549:qk], [federated.0sz47380z89mjr1epkikd0k516ws].[usr:Ch.Net Sales Amount (copy)_1243837985067937826:qk], [federated.0sz47380z89mjr1epkikd0k516ws].[none:Date Range Start (copy)_1490410069688737805:qk], [federated.0sz47380z89mjr1epkikd0k516ws].[none:Date Range Start A (copy)_1490410069688877071:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Sheet 60",
+            "Rows": "",
+            "Columns": "",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Sheet 61",
+            "Rows": "",
+            "Columns": "",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Start Guide Index",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1505046702435622924:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Start Guide Index 2.0",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1505046702435622924:qk]",
+            "Filters": "",
+            "Legend": "",
+            "is_parameter": false
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "Top Account Owner",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Best Deal Customer (copy)_456833954059218959:nk]",
+            "Filters": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Best Deal (copy)_456833954056126477:nk]",
+            "Legend": "",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "color 2",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1247215624193130510:qk]",
+            "Filters": "",
+            "Legend": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:P.Menu 1 (copy)_1247215624183394306:nk]",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "color 3",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1247215624193130510:qk]",
+            "Filters": "",
+            "Legend": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:P.Menu 1 (copy) (copy)_1247215624183406595:nk]",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "color 4",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1247215624193130510:qk]",
+            "Filters": "",
+            "Legend": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:P.Menu 3 (copy)_1247215624183525380:nk]",
+            "is_parameter": true
+        },
+        {
+            "Type": "Worksheet",
+            "Source": "color1",
+            "Rows": "",
+            "Columns": "[federated.0sz47380z89mjr1epkikd0k516ws].[usr:Calculation_1247215624193130510:qk]",
+            "Filters": "",
+            "Legend": "[federated.0sz47380z89mjr1epkikd0k516ws].[none:Calculation_1247215624183128065:nk]",
+            "is_parameter": true
+        },
+        {
+            "Type": "Dashboard",
+            "Source": "About",
+            "Worksheets": "",
+            "Rows": "",
+            "Columns": "",
+            "Filters": "",
+            "Legend": ""
+        },
+        {
+            "Type": "Dashboard",
+            "Source": "Accounts",
+            "Worksheets": "",
+            "Rows": "",
+            "Columns": "",
+            "Filters": "",
+            "Legend": ""
+        },
+        {
+            "Type": "Dashboard",
+            "Source": "Overview",
+            "Worksheets": "",
+            "Rows": "",
+            "Columns": "",
+            "Filters": "",
+            "Legend": ""
+        },
+        {
+            "Type": "Dashboard",
+            "Source": "Performance",
+            "Worksheets": "",
+            "Rows": "",
+            "Columns": "",
+            "Filters": "",
+            "Legend": ""
+        }
+    ],
+    "csv_files": [],
+    "hyper_files": [
+        "/Users/wolf/Documents/codes/output/input_tableau_output/Data/Data Source/Fact_Sales+.hyper"
+    ],
+    "csv_preview": []
+}
