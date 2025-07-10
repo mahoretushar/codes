@@ -15,3 +15,9 @@ def add(a, b):
 
 
 print(add(var_a, var_b))
+
+
+
+# Creating new function for finding something
+def pr():
+    print(f"This is a custom Message")
