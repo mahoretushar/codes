@@ -1,25 +1,32 @@
-# Program to find factorial of a number using recursion
-def factorial(n):
-    if n == 0 or n == 1:
-        return 1
-    else:
-        return n * factorial(n - 1) 
-    
+# I want a code for binary search in python
+def binary_search(arr, target):
+    left, right = 0, len(arr) - 1
+    while left <= right:
+        mid = (left + right) // 2
+        if arr[mid] == target:
+            return mid
+        elif arr[mid] < target:
+            left = mid + 1
+        else:
+            right = mid - 1
+    return -1
+
+
 # Test cases
-def test_factorial():   
-    assert factorial(0) == 1, "Test case 0 failed"
-    assert factorial(1) == 1, "Test case 1 failed"
-    assert factorial(2) == 2, "Test case 2 failed"
-    assert factorial(3) == 6, "Test case 3 failed"
-    assert factorial(4) == 24, "Test case 4 failed"
-    assert factorial(5) == 120, "Test case 5 failed"
-    assert factorial(6) == 720, "Test case 6 failed"
+def test_binary_search():
+    assert binary_search([1, 2, 3, 4, 5], 3) == 2, "Test case 1 failed"
+    assert binary_search([1, 2, 3, 4, 5], 6) == -1, "Test case 2 failed"
+    assert binary_search([1, 2, 3, 4, 5], 1) == 0, "Test case 3 failed"
+    assert binary_search([1, 2, 3, 4, 5], 5) == 4, "Test case 4 failed"
+    assert binary_search([1, 2, 3, 4, 5], 0) == -1, "Test case 5 failed"
     print("All test cases passed!")
 
 if __name__ == "__main__":
-    test_factorial()
-    print("Factorial function is working correctly.")
+    test_binary_search()
+    print("Binary search function is working correctly.")
     # Example usage
-    print("Factorial of 5 is:", factorial(5))
-    print("Factorial of 6 is:", factorial(6))
-    print("Factorial of 7 is:", factorial(7))
+    print("Binary search of 3 in [1, 2, 3, 4, 5] is:", binary_search([1, 2, 3, 4, 5], 3))
+    print("Binary search of 6 in [1, 2, 3, 4, 5] is:", binary_search([1, 2, 3, 4, 5], 6))
+    print("Binary search of 1 in [1, 2, 3, 4, 5] is:", binary_search([1, 2, 3, 4, 5], 1))
+    print("Binary search of 5 in [1, 2, 3, 4, 5] is:", binary_search([1, 2, 3, 4, 5], 5))
+    print("Binary search of 0 in [1, 2, 3, 4, 5] is:", binary_search([1, 2, 3, 4, 5], 0))
