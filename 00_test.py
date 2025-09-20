@@ -30,3 +30,4 @@ if __name__ == "__main__":
     print("Binary search of 1 in [1, 2, 3, 4, 5] is:", binary_search([1, 2, 3, 4, 5], 1))
     print("Binary search of 5 in [1, 2, 3, 4, 5] is:", binary_search([1, 2, 3, 4, 5], 5))
     print("Binary search of 0 in [1, 2, 3, 4, 5] is:", binary_search([1, 2, 3, 4, 5], 0))
+    print("This is going to be amazing.")
